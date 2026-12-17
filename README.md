@@ -9,11 +9,11 @@ A collection of my 5 favorite cases from the Fall Semester in DATA 6560: Sports 
 
 ## Selected Showcase Items
 
+### Case 4: The Simulation
+Build a Monte Carlo Simulator to determine where a football club is likely to finish the season in the standings
+
 ### Case 6: Overpaid?
 Using statistics and salaries from the 2018-19 Sacramento Kings roster, determine who is the most overpaid, and underpaid players on the team
-
-### Case 8: Fourth Down Decision Chart
-Using historical NFL plays data, construct a fourth down decision chart to decide whether to "go for it," punt, or kick a field goal given a specific down and distance on fourth down. 
 
 ### Case 9: Draft Day
 Help a NFL franchise to evaluate three draft day options: hold, trade up, or trade down by using expected value from historical NFL draft 
