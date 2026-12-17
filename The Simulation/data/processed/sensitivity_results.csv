@@ -1,0 +1,13 @@
+assumption,scenario,p_top,p_rel,mean_pos,mean_pts,delta_p_top
+BASE CASE,as modelled,0.05015,0.0,5.88405,65.25715,0.0
+Shrinkage k (prior strength),k = 2,0.03535,0.0,5.89895,65.6994,-0.0148
+Shrinkage k (prior strength),k = 12,0.06815,0.0,5.8808,64.7629,0.018000000000000002
+Home-advantage size,HFA x0.85,0.0422,0.0,5.9561,64.85385,-0.007949999999999999
+Home-advantage size,HFA x1.15,0.05845,0.0,5.82095,65.5155,0.008300000000000002
+Overall scoring rate,goals x0.95,0.04855,0.0,5.88745,65.343,-0.0015999999999999973
+Overall scoring rate,goals x1.05,0.05095,0.0,5.8875,65.1925,0.0008000000000000021
+Opponent adjustment,none (raw ratings),0.0485,0.0,5.869,65.5446,-0.0016499999999999987
+Manchester United true strength,attack -10%,0.0268,0.0,6.13855,63.4479,-0.02335
+Manchester United true strength,attack +10%,0.0856,0.0,5.6643,66.96,0.035449999999999995
+Manchester United true strength,defence 10% leakier,0.03055,0.0,6.0878,63.8239,-0.0196
+Manchester United true strength,defence 10% tighter,0.08145,0.0,5.68485,66.7701,0.031299999999999994

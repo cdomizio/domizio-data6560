@@ -1,0 +1,36 @@
+{
+  "team": "Manchester United",
+  "seed": 42,
+  "n_sims": 20000,
+  "freeze_note": "# EPL 2018-19 season,played matches through freeze date 2019-01-02 (inclusive),,,",
+  "p_top": 0.05015,
+  "p_top_ci95": 0.0030248514803540355,
+  "p_rel": 0.0,
+  "p_rel_ci95": 0.0,
+  "mode_position": 6,
+  "mode_prob": 0.6075,
+  "mean_position": 5.88405,
+  "median_position": 6.0,
+  "pos_10th": 5.0,
+  "pos_90th": 7.0,
+  "mean_points": 65.25715,
+  "pts_10th": 59.0,
+  "pts_90th": 72.0,
+  "replicate_seeds_p_top": [
+    0.0507,
+    0.05045,
+    0.05135,
+    0.0479,
+    0.05195
+  ],
+  "replicate_range": 0.004050000000000005,
+  "split_half": [
+    0.0491,
+    0.0512
+  ],
+  "top3_sensitive_assumptions": [
+    "Manchester United true strength",
+    "Shrinkage k (prior strength)",
+    "Home-advantage size"
+  ]
+}

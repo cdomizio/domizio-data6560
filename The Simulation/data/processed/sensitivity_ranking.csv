@@ -1,0 +1,6 @@
+assumption,swing_in_p_top,low,high
+Manchester United true strength,0.05879999999999999,0.0268,0.0856
+Shrinkage k (prior strength),0.0328,0.03535,0.06815
+Home-advantage size,0.01625,0.0422,0.05845
+Overall scoring rate,0.0023999999999999994,0.04855,0.05095
+Opponent adjustment,0.0,0.0485,0.0485
