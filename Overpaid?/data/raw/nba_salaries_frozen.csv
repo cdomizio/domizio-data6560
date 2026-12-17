@@ -1,0 +1,27 @@
+# Sacramento Kings 2018-19 salary ledger, frozen for course use
+# Source: erikgregorywebb/datasets nba-salaries.csv (public dataset mirroring Basketball-Reference)
+# Access date: 2026-08-25
+# Rows: 19
+# NOTE: This source appears to be a season-end snapshot of players on the roster at
+# the reporting date. Some mid-season transactions may not be fully captured.
+# Handling of mid-season roster changes is part of the case exercise.
+player_name,position_source,team_full,season_label,salary_usd
+Harrison Barnes, SF,Sacramento Kings,2018-19,24107258
+Iman Shumpert, SG,Sacramento Kings,2018-19,11011234
+Bogdan Bogdanovic, SG,Sacramento Kings,2018-19,9000000
+Kosta Koufos, C,Sacramento Kings,2018-19,8739500
+Marvin Bagley III, PF,Sacramento Kings,2018-19,7305600
+Nemanja Bjelica, PF,Sacramento Kings,2018-19,6500000
+De'Aaron Fox, PG,Sacramento Kings,2018-19,5470920
+Ben McLemore, SF,Sacramento Kings,2018-19,5460000
+Willie Cauley-Stein, C,Sacramento Kings,2018-19,4696875
+Buddy Hield, SG,Sacramento Kings,2018-19,3844760
+Yogi Ferrell, PG,Sacramento Kings,2018-19,3000000
+Justin Jackson, SF,Sacramento Kings,2018-19,2807880
+Harry Giles III, C,Sacramento Kings,2018-19,2207040
+Corey Brewer, SG,Sacramento Kings,2018-19,2000000
+Caleb Swanigan, PF,Sacramento Kings,2018-19,1740000
+Skal Labissiere, PF,Sacramento Kings,2018-19,1544951
+Troy Williams, F,Sacramento Kings,2018-19,1512601
+Frank Mason III, PG,Sacramento Kings,2018-19,1378242
+BJ Johnson, SF,Sacramento Kings,2018-19,42634

@@ -1,0 +1,28 @@
+# Sacramento Kings 2018-19 — Roster Identification Reference
+# Purpose: identify the roster universe for the analysis and provide any
+# identifiers that help resolve name matches when students acquire
+# performance data from Basketball-Reference or another public source.
+# The 'note' column flags mid-season roster complications that require handling.
+# Non-NBA exhibition-team labels (Rising Stars, Team USA, All-Star Game) have
+# been filtered out — only real inter-team trades are flagged.
+player_name_salary_source,player_name_alternate,position,salary_usd,note
+Harrison Barnes,, SF,24107258.0,Played for multiple NBA teams in 2018-19 (SAC + DAL) — traded during the season. Salary figure may not reflect prorated SAC-book cost.
+Iman Shumpert,, SG,11011234.0,Played for multiple NBA teams in 2018-19 (SAC + HOU) — traded during the season. Salary figure may not reflect prorated SAC-book cost.
+Bogdan Bogdanovic,, SG,9000000.0,
+Kosta Koufos,, C,8739500.0,
+Marvin Bagley III,, PF,7305600.0,
+Nemanja Bjelica,, PF,6500000.0,
+De'Aaron Fox,, PG,5470920.0,
+Ben McLemore,, SF,5460000.0,
+Willie Cauley-Stein,, C,4696875.0,
+Buddy Hield,, SG,3844760.0,
+Yogi Ferrell,, PG,3000000.0,
+Justin Jackson,, SF,2807880.0,Played for multiple NBA teams in 2018-19 (SAC + DAL) — traded during the season. Salary figure may not reflect prorated SAC-book cost.
+Harry Giles III,, C,2207040.0,
+Corey Brewer,, SG,2000000.0,Played for multiple NBA teams in 2018-19 (SAC + PHI) — traded during the season. Salary figure may not reflect prorated SAC-book cost.
+Caleb Swanigan,, PF,1740000.0,Played for multiple NBA teams in 2018-19 (SAC + POR) — traded during the season. Salary figure may not reflect prorated SAC-book cost.
+Skal Labissiere,, PF,1544951.0,Played for multiple NBA teams in 2018-19 (SAC + POR) — traded during the season. Salary figure may not reflect prorated SAC-book cost.
+Troy Williams,, F,1512601.0,
+Frank Mason III,, PG,1378242.0,
+BJ Johnson,, SF,42634.0,Played for multiple NBA teams in 2018-19 (SAC + ATL) — traded during the season. Salary figure may not reflect prorated SAC-book cost.
+,Alec Burks,,,Appeared for SAC in 2018-19 (per public game logs) but not in the salary snapshot. Season NBA teams: CLE/SAC/UTAH. Contract was likely booked to another team for salary purposes.
