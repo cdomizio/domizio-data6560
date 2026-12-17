@@ -1,0 +1,12 @@
+# FICTIONAL COMPOSITE PITCHER: 'Marcus Steele'
+# INSTRUCTOR-GENERATED. Not a real player. Workload profile built from
+# realistic historical patterns to support cohort-comparison analysis.
+# 6-season history 2020-2025; subject year is 2025 (age 31).
+# Do NOT treat as a medical prediction task.
+playerID,pitcher_name,fictional_composite,yearID,age,GS,IP,BFP,ERA,SO,BB
+SUBJECT001,Marcus Steele,True,2020,26,12,64.2,275,3.85,55,22
+SUBJECT001,Marcus Steele,True,2021,27,27,158.1,655,3.62,145,48
+SUBJECT001,Marcus Steele,True,2022,28,32,192.0,782,3.31,187,51
+SUBJECT001,Marcus Steele,True,2023,29,33,218.1,890,2.98,210,44
+SUBJECT001,Marcus Steele,True,2024,30,32,201.2,830,3.44,198,55
+SUBJECT001,Marcus Steele,True,2025,31,33,217.2,895,3.15,218,48
