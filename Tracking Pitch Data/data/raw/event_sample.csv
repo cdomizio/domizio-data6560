@@ -1,0 +1,29 @@
+# INSTRUCTOR-GENERATED INSTRUCTIONAL SOCCER EVENT DATA
+# Not sourced from any real vendor. Not a real match.
+# Synthetic data for DATA 6560 Case 10 use only.
+# Linked to tracking_sample.csv by possession_id and frame_start/frame_end.
+event_id,match_id,possession_id,timestamp_sec,frame_start,frame_end,event_type,team_id,player_id,outcome,receiver_player_id,start_x,start_y,end_x,end_y,duration_sec
+E0001,M001,M001_P001,0.0,0,14,pass,TEAM_A,A06,success,A07,-15,2,-8.0,-12,1.4
+E0002,M001,M001_P001,1.4,14,32,carry,TEAM_A,A07,success,,-8,-12,4.0,-15,1.8
+E0003,M001,M001_P001,3.2,32,45,pass,TEAM_A,A07,success,A09,4,-15,18.0,-18,1.3
+E0004,M001,M001_P001,4.5,45,61,carry,TEAM_A,A09,success,,18,-18,30.0,-18,1.6
+E0005,M001,M001_P001,6.1,61,72,pass,TEAM_A,A09,success,A10,30,-18,35.0,0,1.1
+E0006,M001,M001_P001,7.2,72,81,shot,TEAM_A,A10,on_target,,35,0,52.5,1,0.9
+E0007,M001,M001_P002,10.5,105,117,pass,TEAM_B,B01,success,B03,-50,0,-32.0,-8,1.2
+E0008,M001,M001_P002,11.7,117,128,pass,TEAM_B,B03,success,B02,-32,-8,-30.0,-22,1.1
+E0009,M001,M001_P002,12.8,128,152,carry,TEAM_B,B02,success,,-30,-22,-15.0,-22,2.4
+E0010,M001,M001_P002,15.2,152,167,pass,TEAM_B,B02,success,B08,-15,-22,0.0,5,1.5
+E0011,M001,M001_P002,16.7,167,183,pass,TEAM_B,B08,success,B11,0,5,20.0,22,1.6
+E0012,M001,M001_P002,18.3,183,192,shot,TEAM_B,B11,off_target,,20,22,52.5,-2,0.9
+E0013,M001,M001_P003,22.0,220,223,recovery,TEAM_A,A04,success,,-42,5,-42.0,5,0.3
+E0014,M001,M001_P003,22.3,223,237,pass,TEAM_A,A04,success,A06,-42,5,-15.0,2,1.4
+E0015,M001,M001_P003,23.7,237,251,carry,TEAM_A,A06,success,,-15,2,-5.0,-3,1.4
+E0016,M001,M001_P003,25.1,251,267,pass,TEAM_A,A06,success,A11,-5,-3,22.0,18,1.6
+E0017,M001,M001_P003,26.7,267,282,carry,TEAM_A,A11,success,,22,18,38.0,15,1.5
+E0018,M001,M001_P003,28.2,282,289,pass,TEAM_A,A11,success,A10,38,15,42.0,-3,0.7
+E0019,M001,M001_P003,28.9,289,294,shot,TEAM_A,A10,goal,,42,-3,52.5,0,0.5
+E0020,M001,M001_P004,34.0,340,349,pass,TEAM_B,B10,success,B08,0,0,-5.0,8,0.9
+E0021,M001,M001_P004,34.9,349,361,pass,TEAM_B,B08,success,B06,-5,8,-18.0,2,1.2
+E0022,M001,M001_P004,36.1,361,378,carry,TEAM_B,B06,success,,-18,2,-8.0,5,1.7
+E0023,M001,M001_P004,37.8,378,392,pass,TEAM_B,B06,failure,B11,-8,5,5.0,14,1.4
+E0024,M001,M001_P004,39.2,392,394,turnover,TEAM_B,B06,intercepted,A07,5,14,5.0,14,0.2
